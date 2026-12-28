@@ -69,4 +69,4 @@ I recently posted a [Twitter thread](https://twitter.com/KittyGiraudel/status/14
 
 30. Simple and strong one for last: be nice to people. We all try to do our job and go through the day. People are not the NPCs of your life. Be kind, don’t burn bridges. Unless they push you around, in which case tear them a new one.
 
-Last but not least, kind thanks to [Adiya Mohr](https://twitter.com/adiyathemighty) for helping me come up with some items in this thread. Make this my last advice then: find yourself a friend like Adiya. ✨
+Last but not least, kind thanks to [Adi Mohr](https://www.adithemighty.com/) for helping me come up with some items in this thread. Make this my last advice then: find yourself a friend like Adi. ✨
