@@ -10,6 +10,12 @@
 		margin-block-start: auto;
 	}
 
+	@media (forced-colors: active) {
+		.Footer {
+			border-top: 2px solid;
+		}
+	}
+
 	.Footer__inner {
 		display: flex;
 		font-size: 80%;

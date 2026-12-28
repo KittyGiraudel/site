@@ -62,6 +62,12 @@
 		z-index: calc(var(--z-set) + 1);
 	}
 
+	@media (forced-colors: active) {
+		.Navigation:not([popover]) {
+			border-bottom: 2px solid;
+		}
+	}
+
 	.Navigation__list {
 		list-style: none;
 		margin: 0;
