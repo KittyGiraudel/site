@@ -4,7 +4,7 @@ import * as cheerio from 'cheerio'
 import type { Element } from 'domhandler'
 import emojiRegex from 'emoji-regex'
 import emojiShortName from 'emoji-short-name'
-import he from 'he'
+import { decode } from 'he'
 import htmlmin from 'html-minifier-terser'
 import markdownIt from 'markdown-it'
 import type { MaybePost, MaybeProject, PostFrontMatter, ProjectFrontMatter } from './eleventy.ts'
@@ -131,7 +131,7 @@ function stripFrontMatter(markdown: string): string {
 }
 
 function stripHtmlEntities(content: string): string {
-	return he.decode(content).replace(/[\u00AD\u200B\u200C\uFEFF]|\u200D/g, '')
+	return decode(content).replace(/[\u00AD\u200B\u200C\uFEFF]|\u200D/g, '')
 }
 
 function ensureValue(value: unknown, message?: string) {

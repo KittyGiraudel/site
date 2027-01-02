@@ -28,7 +28,7 @@
 		"emoji-short-name": "^2.1.0",
 		"fast-xml-parser": "^5.12.2",
 		"grid-rows-masonry": "^1.2.11",
-		"he": "^1.2.0",
+		"he": "^2.0.0",
 		"html-minifier-terser": "^8.0.0",
 		"linkedom": "^0.18.13",
 		"netlify-plugin-cache": "^1.0.3",
