@@ -36,7 +36,7 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.5.14",
-		"@netlify/edge-functions": "^4.0.3",
+		"@netlify/edge-functions": "^5.1.1",
 		"@types/he": "^1.2.3",
 		"@types/markdown-it": "^14.2.0",
 		"@types/node": "^26.6.6",
