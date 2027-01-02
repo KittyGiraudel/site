@@ -18,7 +18,7 @@ export default {
 		'https://www.smashingmagazine.com/author/kitty-giraudel/',
 		'https://11tybundle.dev/authors/kitty-giraudel/',
 		'https://codepen.io/KittyGiraudel',
-		'https://app.daily.dev/kittygiraudel',
+		'https://daily.dev/kittygiraudel',
 		'https://speakerdeck.com/kittygiraudel',
 		'https://tympanus.net/codrops/author/kittygiraudel/',
 		'https://scholar.google.com/citations?user=UfTpt4cAAAAJ&hl=en',
