@@ -59,6 +59,7 @@ export default defineConfig(config => {
 	config.ignores.add('CLAUDE.md')
 	config.ignores.add('STYLEGUIDE.md')
 	config.ignores.add('.cursor')
+	config.ignores.add('.claude')
 
 	// Static file passthrough
 	// ---------------------------------------------------------------------------
