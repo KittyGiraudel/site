@@ -13,3 +13,6 @@ node_modules
 
 # IDE folder
 .vscode
+
+# Claude folder
+.claude
