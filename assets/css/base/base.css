@@ -48,7 +48,7 @@
 	 */
 	:root {
 		/* Colors */
-		--pink: #dd7eb4;
+		--pink: light-dark(#d06ca8, #dd7eb4);
 		--blue: #267cb9;
 		--page-background: light-dark(#faf9fb, #252324);
 		--embed-background-pink: light-dark(#fffafd, #322d2f);
