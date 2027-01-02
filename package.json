@@ -29,7 +29,7 @@
 		"fast-xml-parser": "^5.12.2",
 		"grid-rows-masonry": "^1.2.11",
 		"he": "^1.2.0",
-		"html-minifier-terser": "^7.2.0",
+		"html-minifier-terser": "^8.0.0",
 		"linkedom": "^0.18.13",
 		"netlify-plugin-cache": "^1.0.3",
 		"workbox-cli": "^7.4.1"
@@ -38,7 +38,6 @@
 		"@biomejs/biome": "^2.5.14",
 		"@netlify/edge-functions": "^4.0.3",
 		"@types/he": "^1.2.3",
-		"@types/html-minifier-terser": "^7.0.2",
 		"@types/markdown-it": "^14.2.0",
 		"@types/node": "^26.6.6",
 		"typescript": "^7.0.2"
