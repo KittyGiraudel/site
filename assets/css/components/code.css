@@ -74,11 +74,11 @@
 	.token.prolog,
 	.token.doctype,
 	.token.cdata {
-		color: light-dark(#6f7b80, #a8afb2);
+		color: light-dark(#646f74, #a8afb2);
 	}
 
 	.token.punctuation {
-		color: #95a6ad;
+		color: light-dark(#5f6b70, #95a6ad);
 	}
 
 	.token.property,
@@ -88,7 +88,7 @@
 	.token.constant,
 	.token.symbol,
 	.token.deleted {
-		color: #fc4787;
+		color: light-dark(#c43368, #fd6a9d);
 	}
 
 	.token.selector,
@@ -97,7 +97,7 @@
 	.token.char,
 	.token.builtin,
 	.token.inserted {
-		color: #009f7f;
+		color: light-dark(#007a61, #2bb394);
 	}
 
 	.token.operator,
@@ -105,26 +105,26 @@
 	.token.url,
 	.language-css .token.string,
 	.style .token.string {
-		color: #e17055;
+		color: light-dark(#a8523e, #e6846d);
 	}
 
 	.token.atrule,
 	.token.attr-value,
 	.token.keyword {
-		color: light-dark(#087bd4, #6aafe5);
+		color: light-dark(#076fbf, #6aafe5);
 	}
 
 	.token.function {
-		color: #e84393;
+		color: light-dark(#c23478, #f07ab3);
 	}
 	.token.regex,
 	.token.important,
 	.token.variable {
-		color: #ecb246;
+		color: light-dark(#8a6828, #ecb246);
 	}
 
 	.token.inserted > * {
-		color: #009f7f;
+		color: light-dark(#007a61, #2bb394);
 	}
 
 	.token.important,
